@@ -1,9 +1,21 @@
-# Tumbleyard
+# best-physics-sandbox-game-20261129-0300
 
-A 2D physics sandbox game. Build towers, bridges and chaos out of balls,
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Sakti69/best-physics-sandbox-game-20261129-0300/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Sakti69/best-physics-sandbox-game-20261129-0300/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+
+Tumbleyard — a 2D physics sandbox game. Build towers, bridges and chaos out of balls,
 boxes, planks, wheels, springs, ropes, balloons and bombs, then watch the
 physics do what physics does. No build step, no network requests, no assets:
 everything is drawn on a canvas and every sound is synthesized with WebAudio.
+
+## Run it
+
+```sh
+node serve.ts
+```
+
+Then open http://localhost:8080 in a desktop browser. No network requests, no build step.
 
 ## Play
 
